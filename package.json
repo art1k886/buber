@@ -1,0 +1,12 @@
+{
+  "name": "shostka-3d-multiplayer",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "description": "Shostka 3D with WebSocket multiplayer, streaming radius and imagery layer"
+}
